@@ -68,6 +68,7 @@ data:
         Tag ray
         Path_Key true
         Refresh_Interval 5
+        Skip_Long_Lines On
     [FILTER]
         Name modify
         Match ray
